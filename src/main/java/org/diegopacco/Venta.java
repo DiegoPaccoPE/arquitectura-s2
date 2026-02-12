@@ -50,7 +50,7 @@ class VentaService {
 
 public class Venta {
     public static void main(String[] args) {
-        VentaService svc = new VentaService(new MySQLVentaRepository(), new GmailService());
+        VentaService svc = new VentaService(new MySQLVentaRepository(), new OutlookService());
         svc.procesarVenta("Diego", 300.0);
     }
 }
